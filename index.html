@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eka Mhaulana Saputra — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#1b1f3b;--soft:#5b6180;--y:#ffd23f;--c:#ff6b57;--b:#3d7bff;--m:#2bc48a;--p:#ff9ad5;--bg:#fff;--line:#1b1f3b}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);background-image:radial-gradient(#e3e7f2 1.2px,transparent 1.2px);background-size:22px 22px;color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:"Baloo 2",system-ui,sans-serif;font-weight:800;line-height:1.02;margin:0}
+h2{font-size:clamp(34px,5vw,56px)}
+h3{font-size:24px;line-height:1.15}
+p{margin:0}
+button{font:inherit;cursor:pointer;color:inherit}
+:focus-visible{outline:3px solid var(--b);outline-offset:3px}
+.wrap{max-width:1200px;margin:0 auto;padding-inline:max(18px,4vw)}
+.band{padding-block:clamp(56px,8vw,104px)}
+.kick{display:inline-block;font-weight:700;font-size:15px;background:var(--y);border:2px solid var(--line);border-radius:999px;padding:4px 14px;margin-bottom:16px;transform:rotate(-2deg)}
+.box{background:#fff;border:2.5px solid var(--line);border-radius:22px;box-shadow:6px 6px 0 var(--line)}
+.lede{font-size:18px;color:var(--soft);max-width:60ch;margin-top:14px}
+
+/* nav */
+nav{position:sticky;top:12px;z-index:30;margin:12px auto 0;max-width:1200px;padding-inline:max(18px,4vw)}
+nav .in{display:flex;align-items:center;gap:10px;background:#fff;border:2.5px solid var(--line);border-radius:999px;padding:6px 6px 6px 18px;box-shadow:4px 4px 0 var(--line)}
+.logo{font-family:"Baloo 2";font-weight:800;font-size:22px;text-decoration:none;white-space:nowrap}
+.logo span{color:var(--c)}
+.nl{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.nl a{flex:none;text-decoration:none;font-weight:600;font-size:14px;padding:10px 14px;border-radius:999px}
+.nl a:hover,.nl a.on{background:var(--y)}
+.hi{flex:none;background:var(--c);color:#fff;border:2px solid var(--line);border-radius:999px;padding:9px 18px;font-weight:700;text-decoration:none;font-size:14px}
+@media(max-width:760px){.logo{display:none}.hi{display:none}.nl{margin-left:0}}
+
+/* hero */
+.hero{overflow:hidden;padding-bottom:24px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:36px;align-items:center;padding-top:40px}
+.hello{font-family:"Baloo 2";font-weight:700;font-size:26px;color:var(--c)}
+.hero h1{font-size:clamp(54px,8.5vw,108px);margin-top:4px}
+.squig{display:block;width:min(360px,70%);height:22px;margin:4px 0 18px}
+.role{font-weight:700;font-size:clamp(20px,2.4vw,26px)}
+.hero .lede{margin-top:10px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border:2.5px solid var(--line);border-radius:999px;font-weight:700;text-decoration:none;background:#fff;box-shadow:4px 4px 0 var(--line);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--line)}
+.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--line)}
+.btn.y{background:var(--y)}.btn.b{background:var(--b);color:#fff}
+.stage{position:relative;height:clamp(440px,48vw,580px)}
+.arch{position:absolute;inset:40px 8% 0;background:var(--y);border:2.5px solid var(--line);border-radius:999px 999px 28px 28px;box-shadow:8px 8px 0 var(--line);overflow:hidden}
+.arch::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,transparent 0 22px,rgba(255,255,255,.35) 22px 34px)}
+.arch img{position:absolute;bottom:0;left:50%;translate:-50% 0;width:88%}
+.st{position:absolute;z-index:2;border:2.5px solid var(--line);font-weight:700;line-height:1.15;box-shadow:3px 3px 0 var(--line);animation:bob 5s ease-in-out infinite}
+.st b{display:block;font-family:"Baloo 2";font-size:28px;line-height:1}
+.st1{top:20px;left:0;background:var(--c);color:#fff;border-radius:50%;width:110px;height:110px;display:grid;place-content:center;text-align:center;font-size:13px;rotate:-10deg}
+.st2{top:46%;right:-4px;background:var(--b);color:#fff;border-radius:16px;padding:10px 14px;font-size:14px;rotate:6deg;animation-delay:-1.5s}
+.st3{bottom:24px;left:-4px;background:var(--m);border-radius:16px;padding:10px 14px;font-size:14px;rotate:-5deg;animation-delay:-3s}
+.star{position:absolute;width:46px;z-index:2;animation:spin 12s linear infinite}
+@keyframes bob{50%{translate:0 -10px}}
+@keyframes spin{to{rotate:360deg}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}}
+
+/* ticker */
+.tick{background:var(--c);color:#fff;border-block:2.5px solid var(--line);overflow:hidden;padding:12px 0;margin-top:56px;rotate:-1.2deg;width:104%;margin-left:-2%}
+.tick .tr{display:flex;gap:38px;width:max-content;animation:mq 32s linear infinite;font-family:"Baloo 2";font-weight:800;font-size:24px;white-space:nowrap}
+.tick span::after{content:"✦";margin-left:38px;color:var(--y)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* bento */
+.bento{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:34px}
+.bento>div{padding:24px}
+.big{grid-column:span 2;grid-row:span 2;display:flex;flex-direction:column;gap:14px}
+.big .pic{border-radius:16px;overflow:hidden;border:2px solid var(--line);aspect-ratio:1}
+.num b{display:block;font-family:"Baloo 2";font-weight:800;font-size:clamp(34px,4vw,48px);line-height:1}
+.num span{font-weight:600;font-size:14px}
+.cy{background:var(--y)!important}.cc{background:var(--c)!important;color:#fff}.cb{background:var(--b)!important;color:#fff}.cm{background:var(--m)!important}.cp{background:var(--p)!important}
+.wide{grid-column:span 4}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips span{font-weight:600;font-size:14px;padding:7px 14px;border:2px solid var(--line);border-radius:999px;background:#fff}
+.chips.t span{background:var(--ink);color:#fff}
+@media(max-width:900px){.bento{grid-template-columns:repeat(2,minmax(0,1fr))}.wide,.big{grid-column:span 2}.big{grid-row:auto}}
+
+/* posts */
+.rowhead{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
+.arr{display:flex;gap:10px}
+.arr button{width:50px;height:50px;border-radius:50%;border:2.5px solid var(--line);background:#fff;font-size:20px;font-weight:800;box-shadow:3px 3px 0 var(--line)}
+.scroller{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:30px 6px 26px;scrollbar-width:none}
+.scroller::-webkit-scrollbar{display:none}
+.pol{flex:0 0 min(78vw,290px);scroll-snap-align:start;background:#fff;border:2.5px solid var(--line);border-radius:10px;padding:12px 12px 18px;box-shadow:5px 5px 0 var(--line);transition:rotate .2s,translate .2s;text-align:left}
+.pol:nth-child(odd){rotate:-2deg}.pol:nth-child(even){rotate:2deg}
+.pol:hover{rotate:0deg;translate:0 -6px}
+.pol .ph{aspect-ratio:1;overflow:hidden;border-radius:6px;border:2px solid var(--line);background:#eee}
+.pol .ph img{width:100%;height:100%;object-fit:cover}
+.pol small{display:inline-block;margin-top:12px;font-weight:700;font-size:13px;background:var(--y);border-radius:999px;padding:2px 10px}
+.pol strong{display:block;font-family:"Baloo 2";font-size:21px;line-height:1.15;margin-top:8px}
+.pol p{font-size:14px;color:var(--soft);margin-top:6px}
+
+/* experience */
+.intern{margin-top:34px;background:var(--b)!important;color:#fff;padding:clamp(22px,4vw,40px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px}
+.badge{display:inline-block;background:var(--y);color:var(--ink);border:2px solid var(--line);border-radius:999px;font-weight:700;font-size:13px;padding:3px 12px;margin-bottom:12px}
+.intern h3{font-size:clamp(28px,3.2vw,40px)}
+.intern .meta{opacity:.9;margin-top:8px}
+.istats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:22px 0}
+.istats div{background:#fff;color:var(--ink);border:2px solid var(--line);border-radius:16px;padding:14px}
+.istats b{font-family:"Baloo 2";font-size:30px;line-height:1;display:block;color:var(--c)}
+.istats span{font-size:13px;font-weight:600;line-height:1.3;display:block;margin-top:4px}
+.ilist{display:grid;gap:10px}
+.ilist div{background:rgba(255,255,255,.12);border-radius:14px;padding:12px 16px}
+.ilist strong{display:block}
+.ilist p{font-size:14px;opacity:.9}
+@media(max-width:900px){.intern{grid-template-columns:1fr}}
+@media(max-width:520px){.istats{grid-template-columns:1fr}}
+
+.car{position:relative;border:2.5px solid var(--line);border-radius:18px;overflow:hidden;background:#fff}
+.reel{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.reel::-webkit-scrollbar{display:none}
+.reel figure{flex:0 0 100%;margin:0;scroll-snap-align:start;aspect-ratio:4/3;position:relative;cursor:zoom-in;background:#f1f3f9}
+.reel img{width:100%;height:100%;object-fit:cover}
+.reel figcaption{position:absolute;left:10px;bottom:10px;background:#fff;color:var(--ink);border:2px solid var(--line);font-weight:700;font-size:13px;padding:4px 12px;border-radius:999px}
+.car .ctl{position:absolute;top:10px;right:10px;display:flex;gap:8px}
+.car .ctl button{width:44px;height:44px;border-radius:50%;border:2px solid var(--line);background:var(--y);font-weight:800;font-size:18px;color:var(--ink)}
+.car .cnt{position:absolute;right:10px;bottom:10px;background:var(--ink);color:#fff;font-weight:700;font-size:13px;border-radius:999px;padding:4px 10px}
+
+.roles{display:grid;gap:26px;margin-top:30px}
+.rolec{padding:clamp(22px,3.5vw,36px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
+.rolec:nth-child(2){background:#f2fff9}
+.logos{display:flex;gap:10px;margin-bottom:14px}
+.logos img{height:58px;width:auto;background:var(--ink);border-radius:14px;padding:6px 10px}
+.when{font-weight:700;color:var(--c);font-size:15px}
+.rolec h3{font-size:clamp(26px,3vw,34px);margin-top:2px}
+.org{color:var(--soft);margin-top:4px}
+ul.pt{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:10px}
+ul.pt li{padding-left:30px;position:relative}
+ul.pt li::before{content:"";position:absolute;left:0;top:5px;width:18px;height:18px;border-radius:50%;background:var(--m);border:2px solid var(--line)}
+@media(max-width:900px){.rolec{grid-template-columns:1fr}}
+.earlier{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:26px}
+.earlier div{padding:18px}
+.earlier b{color:var(--b);font-size:14px}
+.earlier strong{display:block;font-family:"Baloo 2";font-size:20px;line-height:1.2;margin-top:4px}
+.earlier span{font-size:14px;color:var(--soft)}
+@media(max-width:900px){.earlier{grid-template-columns:1fr}}
+
+/* projects */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.filters button{min-height:46px;padding:0 20px;border:2.5px solid var(--line);border-radius:999px;background:#fff;font-weight:700}
+.filters button[aria-pressed=true]{background:var(--ink);color:#fff}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:24px;margin-top:28px}
+.proj{display:flex;flex-direction:column;overflow:hidden;transition:transform .2s}
+.proj:hover{transform:translateY(-4px) rotate(-.6deg)}
+.proj .cov{border:0;border-bottom:2.5px solid var(--line);padding:0;aspect-ratio:16/10;overflow:hidden;position:relative;background:#eee}
+.proj .cov img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.proj:hover .cov img{transform:scale(1.06)}
+.proj .cov span{position:absolute;right:10px;top:10px;background:var(--y);border:2px solid var(--line);border-radius:999px;font-weight:700;font-size:13px;padding:3px 12px}
+.proj .in{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.tag{align-self:flex-start;font-weight:700;font-size:13px;border:2px solid var(--line);border-radius:999px;padding:3px 12px}
+.proj p{color:var(--soft);font-size:15px}
+.nums{display:flex;flex-wrap:wrap;gap:16px;margin-top:auto;padding-top:12px;border-top:2px dashed #cfd4e4}
+.nums b{display:block;font-family:"Baloo 2";font-size:24px;line-height:1}
+.nums span{font-size:13px;color:var(--soft)}
+.proj.hide{display:none}
+
+/* talks */
+.talks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:30px}
+.talk{overflow:hidden}
+.talk .top{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;padding:24px}
+.talk .n{font-family:"Baloo 2";font-weight:800;font-size:64px;line-height:.9;background:var(--y);border:2.5px solid var(--line);border-radius:20px;padding:12px 16px 6px;text-align:center}
+.talk .n small{display:block;font-family:"Plus Jakarta Sans";font-size:12px;font-weight:700}
+.talk .car{border-width:2.5px 0 0;border-radius:0}
+@media(max-width:860px){.talks{grid-template-columns:1fr}}
+
+/* awards */
+.aw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px;margin-top:30px;align-items:start}
+.alist{display:grid;gap:12px}
+.alist div{display:flex;gap:14px;align-items:center;padding:12px 16px}
+.medal{flex:none;width:54px;height:54px;border-radius:50%;display:grid;place-content:center;font-family:"Baloo 2";font-weight:800;font-size:17px;border:2.5px solid var(--line)}
+.agal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.agal button{border:2.5px solid var(--line);border-radius:16px;padding:0;overflow:hidden;aspect-ratio:4/3;background:#0b1426;box-shadow:4px 4px 0 var(--line)}
+.agal button:first-child{grid-column:span 2;aspect-ratio:16/9}
+.agal img{width:100%;height:100%;object-fit:cover}
+@media(max-width:900px){.aw{grid-template-columns:1fr}}
+
+/* certs */
+.certs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:18px;margin-top:28px}
+.cert{padding:10px;text-align:left;transition:transform .2s}
+.cert:hover{transform:rotate(-2deg) scale(1.03)}
+.cert img{aspect-ratio:4/3;object-fit:cover;border-radius:12px;width:100%}
+.cert strong{display:block;font-size:14px;line-height:1.3;margin-top:10px}
+.cert small{color:var(--soft);font-size:13px}
+
+/* contact */
+.post{background:var(--y)!important;padding:clamp(26px,5vw,56px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:30px;position:relative;overflow:hidden}
+.post h2{font-size:clamp(40px,6vw,76px)}
+.stamp{position:absolute;top:22px;right:22px;width:96px;height:112px;background:#fff;border:2.5px dashed var(--line);display:grid;place-content:center;text-align:center;font-family:"Baloo 2";font-weight:800;font-size:15px;line-height:1.1;rotate:8deg;color:var(--c)}
+.crows{display:grid;gap:12px;margin-top:26px;max-width:560px}
+.crow{display:flex;align-items:center;gap:12px;background:#fff;border:2.5px solid var(--line);border-radius:16px;padding:10px 10px 10px 18px}
+.crow small{width:70px;flex:none;font-weight:700;color:var(--c)}
+.crow span,.crow a{flex:1;font-weight:700;overflow-wrap:anywhere;text-decoration:none}
+.crow button{flex:none;min-height:44px;padding:0 16px;border:2px solid var(--line);border-radius:999px;background:var(--ink);color:#fff;font-weight:700}
+.post .me{align-self:end;margin:0 0 calc(-1*clamp(26px,5vw,56px))}
+.post .me img{width:min(100%,330px);margin-inline:auto}
+@media(max-width:860px){.post{grid-template-columns:1fr}.stamp{display:none}}
+footer{text-align:center;padding:30px 16px 50px;font-weight:600;color:var(--soft)}
+
+/* lightbox */
+dialog{border:0;padding:0;background:transparent;width:min(1000px,94vw);max-width:none}
+dialog::backdrop{background:rgba(27,31,59,.88)}
+.lb img{max-height:78vh;width:auto;margin:0 auto;border-radius:16px;border:3px solid #fff}
+.lb p{color:#fff;text-align:center;font-weight:700;margin-top:12px}
+.lb .x,.lb .pv,.lb .nx{position:absolute;width:50px;height:50px;border-radius:50%;border:2.5px solid var(--line);background:var(--y);font-weight:800;font-size:20px;color:var(--ink)}
+.lb .x{top:8px;right:8px}.lb .pv{left:8px;top:45%}.lb .nx{right:8px;top:45%}
+.lb{position:relative}
+.toast{position:fixed;left:50%;bottom:22px;translate:-50% 220%;visibility:hidden;background:var(--ink);color:#fff;border-radius:999px;padding:12px 22px;font-weight:700;z-index:60;transition:.3s}
+.toast.show{translate:-50% 0;visibility:visible}
+.confetti{position:fixed;width:10px;height:14px;z-index:70;pointer-events:none;border-radius:2px}
+/* smart photo frame: crop gently toward faces; if the photo's shape is very different from its frame, show it whole on a blurred copy of itself */
+span.fr{position:relative;display:block;width:100%;height:100%;overflow:hidden}
+span.fr img.bg{position:absolute;inset:-24px;width:calc(100% + 48px);height:calc(100% + 48px);max-width:none;object-fit:cover;filter:blur(18px) saturate(1.2);opacity:0;transform:none}
+span.fr.fit img.bg{opacity:1}
+span.fr img.m{position:relative;width:100%;height:100%;object-fit:cover;object-position:var(--pos,50% 30%)}
+span.fr.fit img.m{object-fit:contain}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav><div class="in">
+  <a class="logo" href="#top">maul<span>.</span></a>
+  <div class="nl" id="nl"><a href="#about">About</a><a href="#lately">Lately</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#talks">Talks</a><a href="#awards">Awards</a></div>
+  <a class="hi" href="#contact">Say hi 👋</a>
+</div></nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <p class="hello">Halo! I'm</p>
+      <h1 id="name"></h1>
+      <svg class="squig" viewBox="0 0 360 22" aria-hidden="true"><path d="M4 14 Q 26 2 48 12 T 92 12 T 136 12 T 180 12 T 224 12 T 268 12 T 312 12 T 356 10" fill="none" stroke="#ff6b57" stroke-width="6" stroke-linecap="round"/></svg>
+      <p class="role" id="role"></p>
+      <p class="lede" id="intro"></p>
+      <div class="btns">
+        <a class="btn y" href="#projects">See my work</a>
+        <a class="btn b" id="li" href="#">LinkedIn</a>
+        <button class="btn" type="button" id="copyMail">Copy email</button>
+      </div>
+    </div>
+    <div class="stage">
+      <div class="arch"><img src="baznas-crop.png" alt="Eka in the green Beasiswa Cendekia BAZNAS uniform, arms crossed"></div>
+      <div class="st st1"><b id="gpaSt"></b>GPA</div>
+      <div class="st st2">Ex-intern<br>Kemenkeu RI</div>
+      <div class="st st3">BAZNAS<br>scholar 2025</div>
+      <svg class="star" style="top:6px;right:12%" viewBox="0 0 50 50" aria-hidden="true"><path d="M25 2l6 17 17 6-17 6-6 17-6-17-17-6 17-6z" fill="#3d7bff" stroke="#1b1f3b" stroke-width="2.5"/></svg>
+      <svg class="star" style="bottom:42%;left:2%;width:30px" viewBox="0 0 50 50" aria-hidden="true"><path d="M25 2l6 17 17 6-17 6-6 17-6-17-17-6 17-6z" fill="#ff9ad5" stroke="#1b1f3b" stroke-width="2.5"/></svg>
+    </div>
+  </div>
+  <div class="tick" aria-hidden="true"><div class="tr" id="tick"></div></div>
+</header>
+
+<section class="band" id="about">
+  <div class="wrap">
+    <span class="kick">About me</span>
+    <h2>People first, programs that work</h2>
+    <div class="bento" id="bento"></div>
+  </div>
+</section>
+
+<section class="band" id="lately" style="padding-top:0">
+  <div class="wrap">
+    <div class="rowhead">
+      <div><span class="kick" style="background:var(--p)">Lately on LinkedIn</span><h2>What I've been up to</h2></div>
+      <div class="arr"><button type="button" id="pPrev" aria-label="Previous posts">‹</button><button type="button" id="pNext" aria-label="Next posts">›</button></div>
+    </div>
+    <div class="scroller" id="posts"></div>
+  </div>
+</section>
+
+<section class="band" id="experience" style="padding-top:0">
+  <div class="wrap">
+    <span class="kick" style="background:var(--m)">Experience</span>
+    <h2>Where I've made an impact</h2>
+    <article class="box intern" id="intern"></article>
+    <div class="roles" id="roles"></div>
+    <div class="earlier" id="earlier"></div>
+  </div>
+</section>
+
+<section class="band" id="projects" style="padding-top:0">
+  <div class="wrap">
+    <span class="kick">Projects</span>
+    <h2>Programs I helped build</h2>
+    <p class="lede">Tap any photo to open the full gallery.</p>
+    <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
+    <div class="pgrid" id="pgrid"></div>
+  </div>
+</section>
+
+<section class="band" id="talks" style="padding-top:0">
+  <div class="wrap">
+    <span class="kick" style="background:var(--c);color:#fff">On stage</span>
+    <h2>Talks I've given</h2>
+    <div class="talks" id="talksBox"></div>
+  </div>
+</section>
+
+<section class="band" id="awards" style="padding-top:0">
+  <div class="wrap">
+    <span class="kick" style="background:var(--b);color:#fff">Awards</span>
+    <h2>Recognition</h2>
+    <div class="aw"><div class="alist" id="alist"></div><div class="agal" id="agal"></div></div>
+    <h3 style="margin-top:56px">Certificates</h3>
+    <div class="certs" id="certs"></div>
+  </div>
+</section>
+
+<section class="band" id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="box post">
+      <div class="stamp">JKT<br>2027<br>✉</div>
+      <div>
+        <span class="kick" style="background:#fff">Let's talk</span>
+        <h2>Let's build something people love.</h2>
+        <div class="crows" id="crows"></div>
+      </div>
+      <div class="me"><img src="hero.png" alt="Eka in a white shirt, smiling"></div>
+    </div>
+  </div>
+</section>
+<footer>Made with care · © 2027 Eka Mhaulana Saputra</footer>
+
+<dialog id="lb"><div class="lb">
+  <img id="lbImg" alt="">
+  <p id="lbCap"></p>
+  <button class="x" type="button" aria-label="Close">✕</button>
+  <button class="pv" type="button" aria-label="Previous photo">‹</button>
+  <button class="nx" type="button" aria-label="Next photo">›</button>
+</div></dialog>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="data.js"></script>
+<script>
+{
+const D = window.EKA, $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const src = f => `${f}${/\.(png|jpg)$/.test(f) ? '' : '.jpg'}`;
+const cols = ['cy','cc','cb','cm','cp'];
+const FOCUS = D.focus || {};
+const pic = (f, alt) => `<span class="fr" style="--pos:${FOCUS[f] || '50% 30%'}"><img class="bg" loading="lazy" src="${src(f)}" alt="" aria-hidden="true"><img class="m" loading="lazy" src="${src(f)}" alt="${esc(alt)}"></span>`;
+const fitOne = img => { const fr = img.parentElement, bw = fr.clientWidth, bh = fr.clientHeight; if (!bw || !bh || !img.naturalWidth) return; const ri = img.naturalWidth / img.naturalHeight, rb = bw / bh; fr.classList.toggle('fit', Math.max(ri / rb, rb / ri) > 1.3); };
+const fitAll = () => document.querySelectorAll('span.fr img.m').forEach(fitOne);
+document.addEventListener('load', e => { if (e.target.matches && e.target.matches('span.fr img.m')) fitOne(e.target); }, true);
+addEventListener('resize', fitAll);
+
+$('#name').textContent = D.name;
+$('#role').textContent = D.role;
+$('#intro').textContent = D.intro;
+$('#li').href = D.linkedin;
+$('#gpaSt').textContent = D.edu.gpa;
+const tw = ['Human Resources','Learning & Development','Competency Assessment','Leadership','Public Speaking','Program Execution'];
+$('#tick').innerHTML = [...tw, ...tw].map(w => `<span>${esc(w)}</span>`).join('');
+
+$('#bento').innerHTML = `
+  <div class="box big"><div class="pic">${pic('portrait-formal-crop', 'Eka in batik at Universitas Negeri Jakarta')}</div>
+    <div><h3>${esc(D.edu.school)}</h3><p style="color:var(--soft)">${esc(D.edu.degree)} · ${esc(D.edu.years)}</p>
+    <p style="margin-top:8px">Focus on ${esc(D.edu.focus)}. I turn goals into structured programs with measurable outcomes, and people know me as adaptable, accountable and people-centered.</p></div></div>
+  <div class="box num cy"><b>${esc(D.edu.gpa)}</b><span>GPA / 4.00</span></div>
+  <div class="box num cc"><b>${esc(D.edu.credits)}</b><span>credits completed</span></div>
+  ${D.stats.slice(1).map(([n,l],i) => `<div class="box num ${['cb','cm','cp'][i]}"><b>${esc(n)}</b><span>${esc(l)}</span></div>`).join('')}
+  <div class="box" style="grid-column:span 1"><strong>Tools</strong><div class="chips t">${D.tools.map(t => `<span>${esc(t)}</span>`).join('')}</div></div>
+  <div class="box wide"><strong>Key skills</strong><div class="chips">${D.skills.map(t => `<span>${esc(t)}</span>`).join('')}</div></div>`;
+
+$('#posts').innerHTML = D.posts.map(p => `<button class="pol" type="button" data-lbsrc="${src(p.img)}" data-lbcap="${esc(p.t)}"><div class="ph">${pic(p.img, p.t)}</div><small>${esc(p.date)}</small><strong>${esc(p.t)}</strong><p>${esc(p.d)}</p></button>`).join('');
+const sc = $('#posts');
+$('#pPrev').onclick = () => sc.scrollBy({left: -320, behavior: 'smooth'});
+$('#pNext').onclick = () => sc.scrollBy({left: 320, behavior: 'smooth'});
+
+const reel = (list, alt) => `<div class="car" data-gal='${esc(JSON.stringify(list.map(([f,c]) => [src(f), c])))}'><div class="reel">${list.map(([f,c],i) => `<figure data-i="${i}">${pic(f, c)}<figcaption>${esc(c)}</figcaption></figure>`).join('')}</div><div class="ctl"><button type="button" data-d="-1" aria-label="Previous photo">‹</button><button type="button" data-d="1" aria-label="Next photo">›</button></div><span class="cnt">1 / ${list.length}</span></div>`;
+
+const I = D.intern;
+$('#intern').innerHTML = `<div><span class="badge">Latest · 2026</span><h3>${esc(I.title)}</h3><p class="meta">${esc(I.org)}<br>${esc(I.team)} · ${esc(I.when)}</p>
+  <div class="istats">${I.stats.map(([n,l]) => `<div><b>${esc(n)}</b><span>${esc(l)}</span></div>`).join('')}</div>${reel(I.photos)}</div>
+  <div class="ilist">${I.items.map(([t,d]) => `<div><strong>${esc(t)}</strong><p>${esc(d)}</p></div>`).join('')}</div>`;
+
+$('#roles').innerHTML = D.roles.map(r => `<article class="box rolec"><div><div class="logos">${r.logos.map(l => `<img src="${l}" alt="">`).join('')}</div>
+  <p class="when">${esc(r.when)}</p><h3>${esc(r.title)}</h3><p class="org">${esc(r.org)}</p>
+  <ul class="pt">${r.points.map(p => `<li>${esc(p)}</li>`).join('')}</ul>
+  <div class="chips" style="margin-top:18px">${r.tags.map((t,i) => `<span class="${cols[i]}">${esc(t)}</span>`).join('')}</div></div>${reel(r.photos)}</article>`).join('');
+$('#earlier').innerHTML = D.earlier.map(([w,t,o]) => `<div class="box"><b>${esc(w)}</b><strong>${esc(t)}</strong><span>${esc(o)}</span></div>`).join('');
+
+const cats = ['All', ...new Set(D.projects.map(p => p.cat))];
+const catCol = {Leadership:'var(--y)', Community:'var(--m)', Events:'var(--p)'};
+$('#filters').innerHTML = cats.map((c,i) => `<button type="button" aria-pressed="${i===0}" data-c="${esc(c)}">${esc(c)}</button>`).join('');
+$('#pgrid').innerHTML = D.projects.map(p => `<article class="box proj" data-c="${esc(p.cat)}">
+  <button class="cov" type="button" data-gal='${esc(JSON.stringify(p.g.map(([f,c]) => [src(f), p.t + ' · ' + c])))}' aria-label="Open ${esc(p.t)} gallery">${pic(p.g[0][0], p.g[0][1])}<span>${p.g.length} photos</span></button>
+  <div class="in"><span class="tag" style="background:${catCol[p.cat] || '#fff'}">${esc(p.role)}</span><h3>${esc(p.t)}</h3><p style="color:var(--ink);font-weight:600">${esc(p.s)}</p><p>${esc(p.d)}</p>
+  <div class="nums">${p.n.map(([a,b]) => `<div><b>${esc(a)}</b><span>${esc(b)}</span></div>`).join('')}</div></div></article>`).join('');
+$('#filters').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  document.querySelectorAll('#filters button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  document.querySelectorAll('.proj').forEach(el => el.classList.toggle('hide', b.dataset.c !== 'All' && el.dataset.c !== b.dataset.c));
+});
+
+$('#talksBox').innerHTML = D.talks.map(t => `<article class="box talk"><div class="top"><div class="n">${esc(t.n)}<small>${esc(t.u)}</small></div><div><h3>${esc(t.t)}</h3><p style="color:var(--soft);font-weight:600">${esc(t.s)}</p><p style="margin-top:6px">${esc(t.d)}</p></div></div>${reel(t.g)}</article>`).join('');
+
+const mcol = {'1st':'var(--y)','2nd':'#dfe4ee','3rd':'#f6b98a','2025':'var(--m)'};
+$('#alist').innerHTML = D.awards.map(([m,t]) => `<div class="box"><span class="medal" style="background:${mcol[m] || '#fff'}">${esc(m)}</span><span style="font-weight:600">${esc(t)}</span></div>`).join('');
+const ag = D.awardPhotos.map(([f,c]) => [src(f), c]);
+$('#agal').innerHTML = D.awardPhotos.slice(0,5).map(([f,c],i) => `<button type="button" data-gal='${esc(JSON.stringify(ag))}' data-start="${i}" aria-label="${esc(c)}">${pic(f, c)}</button>`).join('');
+const cg = D.certs.map(([f,t,s]) => [src(f), t + ' · ' + s]);
+$('#certs').innerHTML = D.certs.map(([f,t,s],i) => `<button class="box cert" type="button" data-gal='${esc(JSON.stringify(cg))}' data-start="${i}"><img loading="lazy" src="${src(f)}" alt="Certificate: ${esc(t)}"><strong>${esc(t)}</strong><small>${esc(s)}</small></button>`).join('');
+
+$('#crows').innerHTML = [['Email', D.email, D.email], ['Phone', D.phone, D.phoneRaw], ['LinkedIn', 'linkedin.com/in/emhaulana', D.linkedin]].map(([k,v,c]) => `<div class="crow"><small>${k}</small>${k === 'LinkedIn' ? `<a href="${esc(D.linkedin)}">${esc(v)}</a>` : `<span>${esc(v)}</span>`}<button type="button" data-copy="${esc(c)}">Copy</button></div>`).join('');
+
+/* carousels */
+document.querySelectorAll('.car').forEach(car => {
+  const r = car.querySelector('.reel'), n = r.children.length, cnt = car.querySelector('.cnt');
+  const idx = () => Math.round(r.scrollLeft / r.clientWidth);
+  car.querySelectorAll('[data-d]').forEach(b => b.onclick = e => { e.stopPropagation(); r.scrollTo({left: ((idx() + +b.dataset.d + n) % n) * r.clientWidth, behavior: 'smooth'}); });
+  r.addEventListener('scroll', () => cnt.textContent = `${Math.min(n, idx() + 1)} / ${n}`, {passive: true});
+});
+
+/* lightbox */
+const dlg = $('#lb'); let set = [], at = 0;
+const show = () => { $('#lbImg').src = set[at][0]; $('#lbImg').alt = set[at][1]; $('#lbCap').textContent = set[at][1] + (set.length > 1 ? `  ·  ${at + 1}/${set.length}` : ''); };
+const step = d => { at = (at + d + set.length) % set.length; show(); };
+document.addEventListener('click', e => {
+  if (dlg.contains(e.target)) return;
+  const g = e.target.closest('[data-gal]'), one = e.target.closest('[data-lbsrc]');
+  if (one) { set = [[one.dataset.lbsrc, one.dataset.lbcap]]; at = 0; }
+  else if (g && !e.target.closest('.ctl')) { set = JSON.parse(g.dataset.gal); const fig = e.target.closest('figure'); at = fig ? +fig.dataset.i : +(g.dataset.start || 0); }
+  else return;
+  show(); dlg.showModal();
+});
+dlg.querySelector('.x').onclick = () => dlg.close();
+dlg.querySelector('.pv').onclick = () => step(-1);
+dlg.querySelector('.nx').onclick = () => step(1);
+dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+document.addEventListener('keydown', e => { if (dlg.open && e.key === 'ArrowRight') step(1); if (dlg.open && e.key === 'ArrowLeft') step(-1); });
+
+/* copy + confetti */
+const toast = $('#toast'); let tt;
+const say = m => { toast.textContent = m; toast.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => toast.classList.remove('show'), 2200); };
+const burst = (x, y) => {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const colors = ['#ffd23f','#ff6b57','#3d7bff','#2bc48a','#ff9ad5'];
+  for (let i = 0; i < 28; i++) {
+    const c = document.createElement('i'); c.className = 'confetti'; c.style.background = colors[i % 5]; c.style.left = x + 'px'; c.style.top = y + 'px'; document.body.appendChild(c);
+    const a = Math.random() * Math.PI * 2, v = 80 + Math.random() * 140;
+    c.animate([{transform: 'translate(0,0) rotate(0)', opacity: 1}, {transform: `translate(${Math.cos(a) * v}px,${Math.sin(a) * v + 120}px) rotate(${Math.random() * 720}deg)`, opacity: 0}], {duration: 1100, easing: 'cubic-bezier(.2,.7,.3,1)'}).onfinish = () => c.remove();
+  }
+};
+const copy = async (text, el) => {
+  try { await navigator.clipboard.writeText(text); say('Copied: ' + text); } catch { say(text); }
+  const r = el.getBoundingClientRect(); burst(r.left + r.width / 2, r.top + r.height / 2);
+};
+document.addEventListener('click', e => { const b = e.target.closest('[data-copy]'); if (b) copy(b.dataset.copy, b); });
+$('#copyMail').onclick = e => copy(D.email, e.currentTarget);
+
+/* nav highlight */
+const links = [...document.querySelectorAll('#nl a')];
+const spy = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + en.target.id)); }), {rootMargin: '-45% 0px -50% 0px'});
+links.forEach(a => { const t = document.querySelector(a.getAttribute('href')); if (t) spy.observe(t); });
+}
+</script>
+</body>
+</html>
